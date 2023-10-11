@@ -1,0 +1,1 @@
+© 2023 [Shadow Development](https://shadowdevs.com). All rights reserved.
