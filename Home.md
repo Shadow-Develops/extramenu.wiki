@@ -1,7 +1,9 @@
 # Details
 **Last updated: 10-10-2023**
 
-This documentation goes over everything needed for our [FiveM Extra Menu](//github.com/Shadow-Develops/extramenu). Information about the config and setup is all stated below.
+This documentation goes over everything needed for our [FiveM Extra Menu](//github.com/Shadow-Develops/extramenu).
+<br>
+Information about the config and setup is all stated below.
 
 # Table of Contents
 1. [Home](https://github.com/Shadow-Develops/extramenu/wiki)
