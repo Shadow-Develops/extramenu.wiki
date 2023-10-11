@@ -3,3 +3,4 @@
 [Documentation Site](https://docs.shadowdevs.com)
 ---
 [Get Support](https://shadowdevs.com/contactus)
+---
