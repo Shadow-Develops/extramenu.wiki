@@ -7,7 +7,7 @@ You can find a blank/original `config.lua` in the [Resource](#section-4) section
 ## Config.MenuKey
 This defines the key that opens the menu.
 Default = 244 <kbd>M</kbd>
-
+<br>
 [Controls Documentation](https://docs.fivem.net/game-references/controls/)
 
 ## Config.requirePerms
